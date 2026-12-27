@@ -1,0 +1,16 @@
+{
+  "dataset": {
+    "name": "nfcorpus",
+    "corpus_repo": "BeIR/nfcorpus",
+    "qrels_repo": "BeIR/nfcorpus-qrels",
+    "split": "test",
+    "corpus_revision": "b5026a0e96e8a7ac4f95f482a596389289d46269",
+    "qrels_revision": "a451b3b26d3ae1358f259c1a3a4dd61fcea35a65",
+    "local_dir": null
+  },
+  "stem": true,
+  "top_k": 10,
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "work_dir": ".pipeline_artifacts"
+}

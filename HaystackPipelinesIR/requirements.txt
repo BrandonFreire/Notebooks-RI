@@ -1,0 +1,10 @@
+haystack-ai>=3.5.0
+nltk
+numpy
+scipy
+huggingface-hub
+pyarrow
+pandas
+pytest
+ipykernel
+nbclient
